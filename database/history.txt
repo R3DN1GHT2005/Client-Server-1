@@ -1,0 +1,22 @@
+Server started 2025-10-22 16:42:39 
+Received: l 2025-10-22 16:42:46 
+Command error: The command is invalid! 2025-10-22 16:42:46 
+Received: login : 2025-10-22 16:42:48 
+Command error: The command is invalid! 2025-10-22 16:42:48 
+Received: login : ba 2025-10-22 16:42:50 
+Command error: User not found! 2025-10-22 16:42:50 
+Received: login : andrei 2025-10-22 16:42:53 
+Received: get-proc-info : 2562 2025-10-22 16:43:01 
+Command error: Error: the pid doesn't exist! 2025-10-22 16:43:01 
+Received: get-proc-info : 1 2025-10-22 16:43:11 
+Received: logout 2025-10-22 16:43:31 
+Received: get-logged-users 2025-10-22 16:43:36 
+Command error: You need to log in! 2025-10-22 16:43:36 
+Received: login : andrei 2025-10-22 16:43:59 
+Received: get-logged-users 2025-10-22 16:44:03 
+Received: logout 2025-10-22 16:44:06 
+Received: quit 2025-10-22 16:44:09 
+Server shutting down 2025-10-22 16:44:09 
+Server stopped 2025-10-22 16:44:09 
+41:53 
+Server stopped 2025-10-22 16:41:53 
